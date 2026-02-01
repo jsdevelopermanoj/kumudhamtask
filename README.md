@@ -19,17 +19,11 @@ A full-stack MERN application for managing employee leave requests with approval
 - **Authentication**: JWT, Bcrypt
 - **Database**: MongoDB (with Mongoose ODM)
 
-## Prerequisites
-- Node.js (v14+)
-- MongoDB (v4.4+)
-- npm or yarn
-
-## Installation
 
 ### 1. Clone and Setup
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/jsdevelopermanoj/kumudhamtask.git
 cd leave-management-system
 
 # Install all dependencies
